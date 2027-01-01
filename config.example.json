@@ -1,0 +1,21 @@
+{
+  "host": "veinpool.fr",
+  "port": 3440,
+  "tls": false,
+  "proxy": "",
+  "user": "YOUR_TIDECOIN_WALLET_ADDRESS.worker1",
+  "pass": "x",
+  "algo": "yespowertide",
+  "threads": 2,
+  "diffFactor": 65536,
+  "clientVersion": "yespower-terminal/1.0",
+  "wasmPath": "./wasm/yespower.wasm",
+  "chunkMs": 75,
+  "connectTimeoutMs": 25000,
+  "hashrateSmoothing": 0.25,
+  "hashrateHoldMs": 10000,
+  "statsIntervalMs": 1000,
+  "reconnectMaxAttempts": 5,
+  "reconnectDelayMs": 5000,
+  "debugStratum": false
+}

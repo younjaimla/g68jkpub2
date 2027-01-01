@@ -1,0 +1,22 @@
+{
+  "name": "yespower-terminal-miner",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Standalone Node.js Tidecoin (YespowerTIDE) terminal miner powered by WebAssembly",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "yespower-miner": "./cli.cjs"
+  },
+  "scripts": {
+    "start": "node ./cli.cjs --config ./config.json",
+    "debug": "node ./cli.cjs --config ./config.json --debug-stratum",
+    "list-algos": "node ./cli.cjs --list-algos",
+    "check": "node --check cli.cjs && node --check core.cjs && node --check worker.cjs"
+  },
+  "optionalDependencies": {
+    "ws": "^8.18.0"
+  }
+}

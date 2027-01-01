@@ -1,0 +1,13 @@
+# Local/private configs (keep your real wallet & proxy URL out of git)
+config.local.json
+*.local.json
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
